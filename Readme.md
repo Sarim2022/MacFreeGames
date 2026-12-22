@@ -2,6 +2,8 @@
 
 A console-inspired game hub where you can browse and launch browser games in seconds.
 
+Check : https://sarim2022.github.io/MacFreeGames/
+
 🌐 Hosted on GitHub Pages
 ✨ PS5-inspired interface
 🕹️ Community game contributions
