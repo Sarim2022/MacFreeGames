@@ -7,12 +7,11 @@ The games currently listed in the Game Hub launcher.
 | IceCar | [Play IceCar](https://imperatoranton.github.io/severny-les/minus-34.html) |
 | GTA 5 | [Play GTA 5](https://v2.fiveplay.lol/launcher.html) |
 | Dayshift | [Play Dayshift](https://highvale.basicdough1.chatgpt.site/) |
+| Need for Speed | [Play Need for Speed](https://web.nfsmwo.com/) |
+| Race in China | [Play Race in China](https://shuto-edenfall.tokengremlin.chatgpt.site/) |
+| F1 Race | [Play F1 Race](https://browsergp.com/) |
+| Spiderman | [Play Spiderman](https://swingverse.org/) |
 
-NEW
-Need for speed - https://web.nfsmwo.com/ - logo(nfs)
-Race in China -  https://shuto-edenfall.tokengremlin.chatgpt.site/  - logo(chinedrift)
-F1 Race -  https://browsergp.com/ - logo(f1car)
-Spiderman  - https://swingverse.org/ - logo(spiderman)
 
 ## Adding a game
 
